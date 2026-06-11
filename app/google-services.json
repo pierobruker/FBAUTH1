@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "658390278431",
+    "project_id": "fbauth1-6e3cb",
+    "storage_bucket": "fbauth1-6e3cb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:658390278431:android:30feb4eb012dc4c956d02a",
+        "android_client_info": {
+          "package_name": "com.ucsm.fbauth1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdeiK7WIYOC1hyr3DhNqv5E7Ed92tG19U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
